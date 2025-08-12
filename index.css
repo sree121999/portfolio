@@ -1,0 +1,17 @@
+/* Reset some defaults */
+body {
+  font-family: Arial, sans-serif;
+}
+
+#home {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/background.jpg') no-repeat center center/cover;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+footer {
+  font-size: 14px;
+}
